@@ -6,3 +6,7 @@ __pycache__/
 .env.*
 !.env.example
 _site/
+
+# Private files kept locally (CV drafts, original photos)
+/*.pdf
+/IMG-*.jpg
